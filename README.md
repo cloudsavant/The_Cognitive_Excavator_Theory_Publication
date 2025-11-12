@@ -23,8 +23,6 @@ The work culminates in the **Discipline of Convergence** — the final recogniti
 
 **Complete Publication (PDF):** [The_Cognitive_Excavator_Theory_MASTER_PUBLICATION_v1.0_Tibor_Varga.pdf](The_Cognitive_Excavator_Theory_MASTER_PUBLICATION_v1.0_Tibor_Varga.pdf)
 
-**Source (Markdown):** [The_Cognitive_Excavator_Theory_MASTER_PUBLICATION_v1.0_Tibor_Varga.md](The_Cognitive_Excavator_Theory_MASTER_PUBLICATION_v1.0_Tibor_Varga.md)
-
 ---
 
 ## 🎯 Key Concepts
@@ -53,7 +51,6 @@ The work culminates in the **Discipline of Convergence** — the final recogniti
 .
 ├── LICENSE                                  # CC BY 4.0 license
 ├── README.md                                # This file
-├── The_Cognitive_Excavator_Theory_MASTER_PUBLICATION_v1.0_Tibor_Varga.md
 ├── The_Cognitive_Excavator_Theory_MASTER_PUBLICATION_v1.0_Tibor_Varga.pdf
 └── archive/                                 # Component files and earlier versions
 ```
